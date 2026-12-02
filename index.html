@@ -363,6 +363,33 @@
       background-color: #0d152a !important;
     }
 
+    /* Hero badge card & metrics bar — opacity variants need explicit dark overrides */
+    html.dark [class*="bg-surface-container-lowest\/"] {
+      background-color: rgba(17, 26, 51, 0.95) !important;
+    }
+
+    html.dark [class*="bg-surface-container-low\/"] {
+      background-color: rgba(22, 32, 61, 0.85) !important;
+    }
+
+    html.dark [class*="bg-surface-container\/"] {
+      background-color: rgba(29, 42, 79, 0.85) !important;
+    }
+
+    /* Inverse-surface elements (badges inside hero image etc.) stay fine */
+    html.dark [class*="bg-inverse-surface"] {
+      background-color: rgba(238, 240, 255, 0.12) !important;
+    }
+
+    /* Ambient hero glows — subtler in dark mode */
+    html.dark .bg-secondary-container\/20 {
+      background-color: rgba(64, 194, 253, 0.06) !important;
+    }
+
+    html.dark .bg-primary-fixed\/30 {
+      background-color: rgba(218, 226, 255, 0.06) !important;
+    }
+
     /* Dark mode toggle icon switching */
     html.dark .dark\:hidden {
       display: none !important;
@@ -533,19 +560,7 @@
                     A</span>
                 </div>
               </div>
-              <!-- Secondary Decorative Badge Overlap -->
-              <div
-                class="hidden sm:flex absolute -bottom-6 -left-6 bg-surface-container-lowest p-space-sm rounded-2xl shadow-xl items-center gap-3">
-                <div
-                  class="w-12 h-12 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center">
-                  <span class="material-symbols-outlined text-2xl">verified</span>
-                </div>
-                <div>
-                  <p class="font-label-lg text-label-lg text-on-surface font-bold">100% Standar Resmi</p>
-                  <p class="font-caption text-caption text-on-surface-variant">Sesuai Ukuran &amp; Standar Resmi
-                    Olahraga</p>
-                </div>
-              </div>
+
             </div>
           </div>
         </div>
@@ -614,7 +629,7 @@
               <div class="relative rounded-3xl overflow-hidden shadow-lg bg-surface-container aspect-square">
                 <img class="w-full h-full object-cover"
                   data-alt="Female coach guiding young athletes through agility drills with resistance bands on an indoor court at IDN Sport Center, bright sunlit expansive windows, climbing wall and modern gym mezzanine in the background, candid sports photography with royal blue athletic uniforms"
-                  src="./landing page/a_clean_modern_sports_coaching_session_or_friendly_athletes_training_in_a_state/WhatsApp Image 2026-11-30 at 8.16.06 AM (1).jpeg">
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhRWThOsROczVF03cWhGgHIdbKSUQOio6uT3D6VlBY5E68vg3m9rcSEYvzlNl0JiilPbaBE09bmO_pFxvsogOqceBOEPUdZsDRRBo4jB6idkvAiUJx7HL4dtwK8A5jQ-o61PcqQ5hg6AWqPb9G7teTBZAM8V4D5DTT1oJsE-VlWchkjy8Qkw72ZD7hpLr2f6a-1wQFkoRmE8s_G8Mj3xEWf8C6wmN1zwMfsWzG4a8">
                 <div
                   class="absolute bottom-4 left-4 right-4 p-space-md rounded-2xl bg-inverse-surface/85 backdrop-blur-md text-inverse-on-surface flex items-center justify-between">
                   <div class="flex flex-col">
@@ -737,7 +752,7 @@
               class="filter-card-item flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl card-interactive group">
               <div class="relative h-56 overflow-hidden"><img alt="Badminton Club Santri IDN"
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  src="./landing page/modern_fitness_gym_and_wellness_recovery_studio_with_cardio_machines_weights/WhatsApp Image 2026-11-30 at 8.16.04 AM.jpeg"><span
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhRWThOsROczVF03cWhGgHIdbKSUQOio6uT3D6VlBY5E68vg3m9rcSEYvzlNl0JiilPbaBE09bmO_pFxvsogOqceBOEPUdZsDRRBo4jB6idkvAiUJx7HL4dtwK8A5jQ-o61PcqQ5hg6AWqPb9G7teTBZAM8V4D5DTT1oJsE-VlWchkjy8Qkw72ZD7hpLr2f6a-1wQFkoRmE8s_G8Mj3xEWf8C6wmN1zwMfsWzG4a8"><span
                   class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full text-tertiary font-label-md text-label-md font-bold">Lapangan
                   Indoor Ukuran Standar</span><span
                   class="absolute bottom-3 right-3 bg-inverse-surface/80 backdrop-blur-sm text-inverse-on-surface px-2.5 py-1 rounded-lg font-caption text-caption">80+
@@ -767,7 +782,7 @@
               <div class="relative h-56 overflow-hidden">
                 <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   data-alt="Young student athletes training basketball and agility drills with coach indoors on hardwood court at IDN Sport Center, teamwork and energetic coaching atmosphere"
-                  src="./landing page/modern_premium_indoor_sports_arena_with_high_ceilings_gleaming_polished_wooden/WhatsApp Image 2026-11-30 at 8.16.07 AM (1).jpeg">
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSSV_MPlznBr7Dn5x1fUGQNsAsoBN4nDyz3ujYdb9xGLdRzNAqmXJkXq0gb99eRCZxYHxUFkxYFIPYDlRfekUxkD3VYEjel7o9UC1OPY7uJ-ILLkaj2c08cSyqZ4k5yFoS99ZcLubNVvBHwo-hiLv2AFXPcq-zt2HsY_9NUeHRjIwB21Ast5sq6NzRKpzYFL2xLHGMn6gm6cYPA2Lh4T-ykgfTRJ8gWOJwIwRrQ38">
                 <span
                   class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full text-secondary font-label-md text-label-md font-bold">
                   Youth Development
@@ -901,7 +916,7 @@
               <div class="relative h-52 overflow-hidden">
                 <img alt="Turnamen Futsal Antar-Sekolah IDN Cup 2025"
                   class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                  src="./landing page/modern_premium_indoor_sports_arena_with_high_ceilings_gleaming_polished_wooden/WhatsApp Image 2026-11-30 at 8.16.07 AM (1).jpeg">
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdgB5rcr3A_T9_Fj05yeVrivmyuAbuZCZ3HunXfuMoXzPFWRz7WLpcPXP_ZrHF8AcjbVtYjM6cAnQju3aVx-D7FSn9sHS4XVIuAHTIgSb1ipAoO3DggX5Hqw-mc6YQL0XArPYosbw3gRN7maigaL7LxyTovwOCjCbXay5WF5wRsLOMvNL7l0lC0TpafhFDjg8rgME4hNUdzgE4rnDRhXheqdGUiKRCSED7ErVyc-0">
                 <span
                   class="absolute top-3 left-3 bg-primary-container text-on-primary px-3 py-1 rounded-full font-label-md text-label-md font-bold">
                   Turnamen
@@ -935,7 +950,7 @@
               <div class="relative h-52 overflow-hidden">
                 <img alt="Tips Recovery Otot IDN Sport"
                   class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                  src="./landing page/state_of_the_art_indoor_synthetic_grass_futsal_and_mini_soccer_field_with_crisp/WhatsApp Image 2026-11-30 at 8.16.07 AM.jpeg">
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYljHDtahjToap1Q7Rv9z1BFopJSLKazLhcfU7nzucBaoraNr0rkCa6pvOv7JndT60BVArQ8w_SniKspI4O28bCGhqyBE1WEvOzFs2IaX_Lt2igeKSFTJjuwLZnSkBQ2Cyl-sN5KFPANZXev5kuY7hF4OMddm70cpmQv9qisCUS671HERbyHCfbn18seWcEOfj8t8LvxYCnz6QfPLFxTiIOA3GAqv2a7OjAh8EWI8">
                 <span
                   class="absolute top-3 left-3 bg-secondary text-on-secondary px-3 py-1 rounded-full font-label-md text-label-md font-bold">
                   Kesehatan
@@ -969,7 +984,7 @@
               <div class="relative h-52 overflow-hidden">
                 <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                   data-alt="Athletic coach mentoring smiling young female basketball players indoors during training practice, encouraging sportsmanship and character building"
-                  src="./landing page/modern_fitness_gym_and_wellness_recovery_studio_with_cardio_machines_weights/WhatsApp Image 2026-11-30 at 8.16.04 AM.jpeg">
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEjnjwblIoxp7bzfT_IGA2v0g_9P4_W-96K9rqyIGZBlt3MSBkQ1JGfXsLMuSSMcpQLo7-1aOKzNgZCL-wWya-quuts0Z9dDFY8oCC9NMvi1BESG5bwI-Ps094JTHFE4uIrSxphhIEaQDkdcxO1cx5AXGfchtYtpfINjUtO0dDAbGAnprj5Z0H2sPm9fZ8XXUHV-NdnW9IVagIr0P9tbm3nQeYFVFe2Zsu6Dqb1zo">
                 <span
                   class="absolute top-3 left-3 bg-tertiary-container text-on-tertiary px-3 py-1 rounded-full font-label-md text-label-md font-bold">
                   Pembinaan
@@ -1037,8 +1052,7 @@
                   </div>
                   <div>
                     <p class="font-label-lg text-label-lg text-on-surface font-bold">WhatsApp / Telepon</p>
-                    <p class="font-body-md text-body-md text-on-surface-variant">IDN Boarding School, Jonggol, Bogor,
-                      Jawa Barat</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">+62 812-3456-7890 (WhatsApp)<br>+62 (21) 8899-2345</p>
                   </div>
                 </div>
                 <div class="p-space-md rounded-2xl bg-surface-container-low flex items-start gap-space-sm">
@@ -1048,8 +1062,7 @@
                   </div>
                   <div>
                     <p class="font-label-lg text-label-lg text-on-surface font-bold">Email Resmi</p>
-                    <p class="font-body-md text-body-md text-on-surface-variant">IDN Boarding School, Jonggol, Bogor,
-                      Jawa Barat</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">info@idnsportcenter.id</p>
                   </div>
                 </div>
                 <div class="p-space-md rounded-2xl bg-surface-container-low flex items-start gap-space-sm">
@@ -1059,8 +1072,7 @@
                   </div>
                   <div>
                     <p class="font-label-lg text-label-lg text-on-surface font-bold">Jam Operasional</p>
-                    <p class="font-body-md text-body-md text-on-surface-variant">IDN Boarding School, Jonggol, Bogor,
-                      Jawa Barat</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Setiap Hari: 06:00 – 23:00 WIB</p>
                   </div>
                 </div>
               </div>
